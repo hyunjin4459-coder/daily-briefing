@@ -2070,10 +2070,10 @@
     "sp500_entry": 7066.17,
     "sp500_tp": 7419.48,
     "sp500_sl": 6854.18,
-    "outcome": null,
-    "outcome_date": null,
-    "outcome_return": null,
-    "outcome_days": null
+    "outcome": "NEUTRAL",
+    "outcome_date": "2026-12-22",
+    "outcome_return": 4.0,
+    "outcome_days": 10
   },
   {
     "date": "2026-12-13",
@@ -2118,10 +2118,10 @@
     "sp500_entry": 6984.58,
     "sp500_tp": 7333.81,
     "sp500_sl": 6775.04,
-    "outcome": null,
-    "outcome_date": null,
-    "outcome_return": null,
-    "outcome_days": null
+    "outcome": "WIN",
+    "outcome_date": "2026-12-22",
+    "outcome_return": 5.22,
+    "outcome_days": 6
   },
   {
     "date": "2026-12-17",
@@ -2130,10 +2130,10 @@
     "sp500_entry": 6974.08,
     "sp500_tp": 7322.78,
     "sp500_sl": 6764.86,
-    "outcome": null,
-    "outcome_date": null,
-    "outcome_return": null,
-    "outcome_days": null
+    "outcome": "WIN",
+    "outcome_date": "2026-12-22",
+    "outcome_return": 5.38,
+    "outcome_days": 5
   },
   {
     "date": "2026-12-18",
@@ -2178,6 +2178,18 @@
     "sp500_entry": 7301.33,
     "sp500_tp": 7666.4,
     "sp500_sl": 7082.29,
+    "outcome": null,
+    "outcome_date": null,
+    "outcome_return": null,
+    "outcome_days": null
+  },
+  {
+    "date": "2026-12-22",
+    "signal": "SELL",
+    "score": 38,
+    "sp500_entry": 7349.16,
+    "sp500_tp": 7716.62,
+    "sp500_sl": 7128.69,
     "outcome": null,
     "outcome_date": null,
     "outcome_return": null,
