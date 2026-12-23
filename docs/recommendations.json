@@ -2082,10 +2082,10 @@
     "sp500_entry": 7066.17,
     "sp500_tp": 7419.48,
     "sp500_sl": 6854.18,
-    "outcome": null,
-    "outcome_date": null,
-    "outcome_return": null,
-    "outcome_days": null
+    "outcome": "NEUTRAL",
+    "outcome_date": "2026-12-23",
+    "outcome_return": 4.0,
+    "outcome_days": 10
   },
   {
     "date": "2026-12-14",
@@ -2187,6 +2187,18 @@
     "date": "2026-12-22",
     "signal": "SELL",
     "score": 38,
+    "sp500_entry": 7349.16,
+    "sp500_tp": 7716.62,
+    "sp500_sl": 7128.69,
+    "outcome": null,
+    "outcome_date": null,
+    "outcome_return": null,
+    "outcome_days": null
+  },
+  {
+    "date": "2026-12-23",
+    "signal": "HOLD",
+    "score": 58,
     "sp500_entry": 7349.16,
     "sp500_tp": 7716.62,
     "sp500_sl": 7128.69,
